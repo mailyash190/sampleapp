@@ -1,6 +1,6 @@
 FROM ubuntu:latest
 #this is the base image on which deployment is done
-LABEL author="Yashraj"
+LABEL author="mailyash"
 #this is level to add metadata to image
 RUN apt-get update && \
     apt-get install apache2 unzip -y 
